@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "owner": "facebook",
+    "name": "react",
+    "url": "https://github.com/facebook/react",
+    "description": "The library for web and native user interfaces.",
+    "language": "JavaScript",
+    "stars": 232000,
+    "starredAt": "2026-12-08T14:12:00Z"
+  },
+  {
+    "id": 2,
+    "owner": "rust-lang",
+    "name": "rust",
+    "url": "https://github.com/rust-lang/rust",
+    "description": "Empowering everyone to build reliable and efficient software.",
+    "language": "Rust",
+    "stars": 104000,
+    "starredAt": "2026-12-03T09:40:00Z"
+  },
+  {
+    "id": 3,
+    "owner": "vitejs",
+    "name": "vite",
+    "url": "https://github.com/vitejs/vite",
+    "description": "Next generation frontend tooling. It's fast!",
+    "language": "TypeScript",
+    "stars": 73000,
+    "starredAt": "2026-11-27T18:05:00Z"
+  },
+  {
+    "id": 4,
+    "owner": "psf",
+    "name": "requests",
+    "url": "https://github.com/psf/requests",
+    "description": "A simple, yet elegant, HTTP library for Python.",
+    "language": "Python",
+    "stars": 52000,
+    "starredAt": "2026-11-15T21:30:00Z"
+  },
+  {
+    "id": 5,
+    "owner": "golang",
+    "name": "go",
+    "url": "https://github.com/golang/go",
+    "description": "The Go programming language.",
+    "language": "Go",
+    "stars": 128000,
+    "starredAt": "2026-10-29T07:55:00Z"
+  }
+]

@@ -1,0 +1,114 @@
+:root {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --ink: #16202e;
+  --muted: #5d6b7e;
+  --line: #d8dee7;
+  --accent: #1f5fd1;
+  --focus: #1f5fd1;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10161f;
+    --surface: #17202c;
+    --ink: #e6ebf2;
+    --muted: #98a5b8;
+    --line: #2a3646;
+    --accent: #6b9cff;
+    --focus: #6b9cff;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 2.5rem 1rem 4rem;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+  letter-spacing: -0.01em;
+}
+
+.intro {
+  margin: 0 0 1.75rem;
+  color: var(--muted);
+}
+
+.repo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.repo {
+  padding: 1rem 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.repo:first-child { border-top: 0; }
+
+.repo-name {
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.repo-name:hover { text-decoration: underline; }
+
+.repo-name:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.repo-owner { font-weight: 400; color: var(--muted); }
+
+.repo-desc {
+  margin: 0.25rem 0 0.5rem;
+  max-width: 60ch;
+}
+
+.repo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.lang::before {
+  content: "";
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.4rem;
+  border-radius: 50%;
+  background: var(--lang-color, var(--muted));
+}
+
+.status {
+  padding: 1.25rem;
+  color: var(--muted);
+}
+
+.status.error { color: #c0392b; }

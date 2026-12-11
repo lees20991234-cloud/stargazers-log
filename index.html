@@ -1,11 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>Stargazers log</title>
-  </head>
-  <body>
-    <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Starred repositories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Starred repositories</h1>
+    <p class="intro">Projects we've starred, newest first.</p>
+    <p id="status" class="status" role="status">Loading…</p>
+    <ul id="repo-list" class="repo-list"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
 </html>
